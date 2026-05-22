@@ -1,24 +1,19 @@
-import logo from './logo.svg';
 import './App.css';
+import {AdatProvider} from "./Context/AdatContext"
+import Urlap from './components/Urlap'; 
+import Card from './components/Card';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <AdatProvider>
+      <div className="container">
+        <header><h1>Események neked</h1></header>
+        <main>
+          <Urlap/>
+          <Card/>
+        </main>
+      </div>
+    </AdatProvider>
   );
 }
 
